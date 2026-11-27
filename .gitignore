@@ -1,0 +1,15 @@
+# env and wildcard ignores
+*.env
+.env.*
+*.log
+
+# Application wide ignores
+node_modules/
+dist/
+coverage/
+
+# build ignores
+build/
+
+# Exceptions
+!.env.example
